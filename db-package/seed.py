@@ -24,7 +24,7 @@ from models import User, Item, Notification, Reservation, Rental, OverdueNotific
 # ===== 발표/시연 설정 =========================================================
 # 연체 메일은 아래 이메일로 실제 발송됨. 발표 때 받은 메일을 보여줄 수 있는 주소로 바꿔서 사용
 ADMIN_SEED_EMAIL = "admin@example.com"   # 관리자 로그인 이메일 (관리자 수신 메일은 .env 의 ADMIN_EMAIL)
-HWANG_EMAIL = "sgwhang@gmail.com"        # 황상건: 라이브 연체 메일을 받을 주소
+HWANG_EMAIL = "sgwhang@example.com"        # 황상건: 라이브 연체 메일을 받을 주소
 NAM_EMAIL = "namhs@example.com"          # 남희성: 이미 연체 상태인 계정 (예약 차단 시연용)
 LIVE_DEMO_DUE_MINUTES = 3                # 라이브 연체: 시드 후 이 시간(분)이 지나면 '농구공' 대여가 연체로 바뀜
 
